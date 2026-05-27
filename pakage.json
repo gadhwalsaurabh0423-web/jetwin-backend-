@@ -1,0 +1,9 @@
+{
+  "name": "jetwin-backend",
+  "version": "1.0.0",
+  "description": "Backend engine for JET WIN",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
